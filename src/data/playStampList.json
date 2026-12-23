@@ -2362,5 +2362,37 @@
     "stamp_usestartdate": "",
     "stamp_useenddate": "",
     "stamp_memo": ""
+  },
+  {
+    "stamp_num": 258,
+    "stamp_play_num": 73,
+    "stamp_play_name": "화이트 클로버",
+    "stamp_benefit_num": 4,
+    "stamp_benefit": "50% 할인권 1매",
+    "stamp_and_benefit":"",
+    "stamp_or_benefit":"",
+    "stamp_benefit_emoji":"🎟️",
+    "stamp_url": "",
+    "stamp_getstartdate": "",
+    "stamp_getenddate": "",
+    "stamp_usestartdate": "2027-02-10",
+    "stamp_useenddate": "2027-04-11",
+    "stamp_memo": ""
+  },
+  {
+    "stamp_num": 259,
+    "stamp_play_num": 73,
+    "stamp_play_name": "화이트 클로버",
+    "stamp_benefit_num": 7,
+    "stamp_benefit": "지정 폴라로이드 1매 + 포포의 럭키 쿠폰(포커스테이지 라인업 40% 할인권) 1매",
+    "stamp_and_benefit":"",
+    "stamp_or_benefit":"",
+    "stamp_benefit_emoji":"🎁",
+    "stamp_url": "",
+    "stamp_getstartdate": "",
+    "stamp_getenddate": "",
+    "stamp_usestartdate": "",
+    "stamp_useenddate": "2027-12-31",
+    "stamp_memo": ""
   }
 ]
