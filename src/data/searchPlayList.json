@@ -838,5 +838,47 @@
     "play_url_n" : null,
     "play_firststamp": 2,
     "play_emoji" : "☀️"
+  },
+  {
+    "play_num": 61,
+    "play_name": "미아 파밀리아",
+    "play_genre": "뮤지컬",
+    "play_start": "2027-02-02",
+    "play_end": "2027-05-07",
+    "play_cast": "김도빈, 이종석, 김서환, 조풍래, 현석준, 임태현, 박영수, 박좌헌, 조민호",
+    "play_stamp": 7,
+    "play_url_t": "https://www.ticketlink.co.kr/product/67715",
+    "play_url_y" : null,
+    "play_url_n" : "https://nol.yanolja.com/ticket/products/26017784",
+    "play_firststamp": 1,
+    "play_emoji" : "🐟"
+  },
+  {
+    "play_num": 62,
+    "play_name": "B사감: 악당의 러브레터",
+    "play_genre": "뮤지컬",
+    "play_start": "2027-01-19",
+    "play_end": "2027-04-04",
+    "play_cast": "임찬민, 정우연, 박새힘, 김경민, 임예진, 이지연, 김서연",
+    "play_stamp": 7,
+    "play_url_t": "https://www.ticketlink.co.kr/product/67734",
+    "play_url_y" : null,
+    "play_url_n" : null,
+    "play_firststamp": 1,
+    "play_emoji" : "💌"
+  },
+  {
+    "play_num": 63,
+    "play_name": "나르치스와 골드문트",
+    "play_genre": "뮤지컬",
+    "play_start": "2026-12-22",
+    "play_end": "2027-03-14",
+    "play_cast": "박유덕, 유승현, 최호승, 안재영, 문성일, 임별, 강찬, 김지온, 동현, 김현진, 박경호",
+    "play_stamp": 6,
+    "play_url_t": "https://www.ticketlink.co.kr/product/67129",
+    "play_url_y" : "https://ticket.yes24.com/Perf/61212?Gcode=009_217_001",
+    "play_url_n" : null,
+    "play_firststamp": 1,
+    "play_emoji" : "🕊"
   }
 ]
